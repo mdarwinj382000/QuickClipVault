@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">QuickClip Vault</string>
+    <string name="app_subtitle">100% Offline Vault</string>
+    <string name="search_placeholder">Search links, notes, or code…</string>
+    <string name="filter_all">All</string>
+
+    <string name="empty_title">No clips saved yet</string>
+    <string name="empty_body">Tap + to store your first link, note, or code snippet offline.</string>
+    <string name="empty_search_title">No matching clips</string>
+    <string name="empty_search_body">Try another keyword or clear your search to see all saved clips.</string>
+    <string name="action_clear_filters">Clear filters</string>
+
+    <string name="sheet_title_add">Add clip</string>
+    <string name="sheet_title_edit">Edit clip</string>
+    <string name="stored_offline">Stored offline</string>
+    <string name="input_label_snippet">Snippet or URL</string>
+    <string name="input_placeholder_snippet">Paste a link, note, or code snippet…</string>
+    <string name="validation_empty_clip">Please enter text before saving.</string>
+    <string name="label_category">Category</string>
+
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_copied">Copied</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+
+    <string name="copied_snackbar">Copied to clipboard</string>
+
+    <string name="delete_dialog_title">Delete clip?</string>
+    <string name="delete_dialog_body">This removes the saved snippet from your offline vault.</string>
+
+    <string name="detail_title">Clip detail</string>
+    <string name="detail_saved_offline_time">Saved offline • %1$s</string>
+    <string name="detail_char_count_single">1 character</string>
+    <string name="detail_char_count_plural">%1$d characters</string>
+    <string name="detail_stored_on_device">Stored on device</string>
+    <string name="qr_caption_title">Scan QR to open on another device</string>
+    <string name="qr_caption_subtitle">Generated 100% offline</string>
+    <string name="qr_too_large">Snippet is too long to encode as a QR code.</string>
+
+    <string name="cd_add_clip">Add new clip</string>
+    <string name="cd_copy_clip">Copy clip</string>
+    <string name="cd_delete_clip">Delete clip</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_back">Back to clips</string>
+    <string name="cd_switch_to_dark">Switch to dark mode</string>
+    <string name="cd_switch_to_light">Switch to light mode</string>
+    <string name="cd_qr_code">Offline QR code for saved clip</string>
+</resources>

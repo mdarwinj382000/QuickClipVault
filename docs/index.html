@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Privacy Policy — QuickClip Vault</title>
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --surface: #F4F3F1;
+      --border: #BEC9C1;
+      --text: #1A1C1A;
+      --muted: #3F4943;
+      --primary: #005139;
+      --badge-bg: #C9EAD8;
+      --badge-fg: #003827;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121412;
+        --surface: #1A1C1A;
+        --border: #3F4943;
+        --text: #E3E2E0;
+        --muted: #BEC9C1;
+        --primary: #86D7B3;
+        --badge-bg: #304D40;
+        --badge-fg: #E3E2E0;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      background: var(--badge-bg);
+      color: var(--badge-fg);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.9rem;
+      line-height: 1.25;
+      color: var(--primary);
+    }
+    .meta {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+    }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.9em;
+    }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">100% Offline • Zero Data Collection</span>
+    <h1>Privacy Policy — QuickClip Vault</h1>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 25, 2026<br>
+      <strong>Developer / Publisher:</strong> Darwin (<code>com.darwin.quickclipvault</code>)
+    </p>
+
+    <section>
+      <h2>Zero Data Collection &amp; Zero Data Sharing</h2>
+      <p>
+        QuickClip Vault is a <strong>100% offline</strong> Android utility. We do
+        <strong>not</strong> collect, transmit, store on remote servers, sell, or share
+        any personal data or usage information.
+      </p>
+      <ul>
+        <li><strong>No Internet Access:</strong> The app does not request the <code>INTERNET</code> permission and cannot connect to any server, API, analytics platform, or ad network.</li>
+        <li><strong>No Runtime Permissions:</strong> The app requests zero dangerous or runtime permissions (no camera, contacts, location, notifications, microphone, or storage permissions).</li>
+        <li><strong>Local-Only Storage:</strong> Every clip, link, note, code snippet, and theme preference is stored exclusively on your device inside a private app-scoped SQLite (Room) database and <code>SharedPreferences</code>.</li>
+        <li><strong>No Cloud Backup:</strong> Cloud backup and device-to-device data extraction are explicitly disabled (<code>android:allowBackup="false"</code>).</li>
+        <li><strong>Offline QR Codes:</strong> QR codes shown on the Clip Detail screen are generated entirely on-device using pure local computation.</li>
+        <li><strong>Clipboard Access:</strong> Text is copied to your device's system clipboard only when you explicitly tap a <strong>Copy</strong> button. The app never reads your clipboard in the background.</li>
+        <li><strong>Deleting Your Data:</strong> Deleting a clip removes it immediately from local SQLite storage. Uninstalling the app or clearing app storage permanently erases all saved data.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Children's Privacy</h2>
+      <p>
+        Because QuickClip Vault collects no data whatsoever, it does not knowingly collect
+        personal information from children or anyone else.
+      </p>
+    </section>
+
+    <section>
+      <h2>Changes to This Policy</h2>
+      <p>
+        If a future version changes any privacy practice, this policy will be updated
+        before the change takes effect.
+      </p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>
+        For questions about this privacy policy, please contact the developer via the
+        Google Play Store listing page.
+      </p>
+    </section>
+
+    <footer>
+      QuickClip Vault (<code>com.darwin.quickclipvault</code>) — No trackers, no ads, no cookies.
+    </footer>
+  </main>
+</body>
+</html>
